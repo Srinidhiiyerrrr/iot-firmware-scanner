@@ -1,5 +1,7 @@
 # 🔍 IoT Firmware Vulnerability Scanner
 
+> **Lab privacy** · The ESP8266 fixture is intentionally insecure. Keep it isolated from personal and production networks. Its checked-in settings leave Wi-Fi off. Keep private settings in the ignored `wifi_local.h` file and never share compiled firmware, captures, extracted files or raw reports. Use synthetic data in examples.
+
 An end-to-end IoT security research tool — analyze firmware files for vulnerabilities, or actively scan and fuzz live devices on the network. Built and tested against both real router firmware and a custom-built vulnerable ESP8266 device.
 
 Built by **Srinidhi B Iyer** — Electronics & Communication Engineering, Vidyavardhaka College of Engineering, Mysuru — as a Security Engineering portfolio project.

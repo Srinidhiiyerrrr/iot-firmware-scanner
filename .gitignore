@@ -39,3 +39,13 @@ desktop.ini
 # Arduino IDE build artifacts
 *.hex
 build/
+
+# Private device configuration and local lab data
+wifi_local.h
+.env
+.env.*
+!.env.example
+*.log
+*.pcap
+*.pcapng
+reports/
